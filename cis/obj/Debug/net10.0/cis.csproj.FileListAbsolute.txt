@@ -1,0 +1,14 @@
+/Users/ma7ameho/Documents/BackEnd/cis/bin/Debug/net10.0/cis
+/Users/ma7ameho/Documents/BackEnd/cis/bin/Debug/net10.0/cis.deps.json
+/Users/ma7ameho/Documents/BackEnd/cis/bin/Debug/net10.0/cis.runtimeconfig.json
+/Users/ma7ameho/Documents/BackEnd/cis/bin/Debug/net10.0/cis.dll
+/Users/ma7ameho/Documents/BackEnd/cis/bin/Debug/net10.0/cis.pdb
+/Users/ma7ameho/Documents/BackEnd/cis/obj/Debug/net10.0/cis.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ma7ameho/Documents/BackEnd/cis/obj/Debug/net10.0/cis.AssemblyInfoInputs.cache
+/Users/ma7ameho/Documents/BackEnd/cis/obj/Debug/net10.0/cis.AssemblyInfo.cs
+/Users/ma7ameho/Documents/BackEnd/cis/obj/Debug/net10.0/cis.csproj.CoreCompileInputs.cache
+/Users/ma7ameho/Documents/BackEnd/cis/obj/Debug/net10.0/cis.dll
+/Users/ma7ameho/Documents/BackEnd/cis/obj/Debug/net10.0/refint/cis.dll
+/Users/ma7ameho/Documents/BackEnd/cis/obj/Debug/net10.0/cis.pdb
+/Users/ma7ameho/Documents/BackEnd/cis/obj/Debug/net10.0/cis.genruntimeconfig.cache
+/Users/ma7ameho/Documents/BackEnd/cis/obj/Debug/net10.0/ref/cis.dll
